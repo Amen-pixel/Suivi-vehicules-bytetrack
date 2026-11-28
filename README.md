@@ -2,6 +2,14 @@
 
 # 📌 Présentation du Projet Hybrid-ByteTrack
 
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0F172A,50:2563EB,100:06B6D4&text=ScanTrack&fontSize=55&fontColor=FFFFFF&animation=fadeIn&desc=G%C3%A9n%C3%A9rez%20%E2%80%A2%20Partagez%20%E2%80%A2%20Suivez%20chaque%20scan&descAlignY=65"
+    alt="ScanTrack Banner"
+    width="100%"
+  />
+</p>
+
 ### Dans les scénarios de trafic routier dense (comme à Cotonou), les occultations temporaires entre véhicules (motos masquées par des bus, voitures se dépassant) provoquent de fréquents sauts d'identifiants (ID Switches). L'algorithme standard ByteTrack, bien que très performant, repose uniquement sur la proximité spatiale (filtre de Kalman) et perd la trace d'un véhicule dès que l'occultation se prolonge.
 
 ### Hybrid-ByteTrack est une extension optimisée de ByteTrack conçue pour maintenir des IDs uniques et stables même après des masquages prolongés, en s'appuyant sur un modèle de détection spécialisé et des mécanismes de mémoire avancés. 
